@@ -1,45 +1,41 @@
-# X Clean - Twitter/X UI Cleaner Extension
+# X/Twitter Cleanup | Hide Menu and Sidebar · Customizable Settings
 
-A privacy-focused Chrome extension that cleans up the Twitter/X interface by hiding unwanted elements and providing customization options.
+A privacy-focused Chrome extension that cleans up the X/Twitter interface. Synced with the X/Twitter clean menu userscript 4.1: same hide rules, same centered larger post area, same four-language labels.
 
 ## 🔒 Privacy & Security
 
 - **No data collection**: This extension does not collect, store, or transmit any personal data
 - **Local operation**: All functionality runs locally within your browser
-- **Minimal permissions**: Only requests necessary permissions for core functionality
+- **Minimal permissions**: Only the `storage` permission, plus host access to x.com / twitter.com
 - **Content Security Policy**: Implements CSP for enhanced security
 - **Open source**: Code is transparent and auditable
 
 ## ✨ Features
 
 ### Hide Elements
-- Hide Grok AI features
-- Hide Premium sign-up prompts
-- Hide subscription messages
-- Hide verified organization promotions
-- Hide other promotional content
+- Hide Grok icon actions (including the Grok dock button and image generation)
+- Hide Premium sign-up and the Premium subscription card
+- Hide Verified Orgs promotions
+- Hide other promotional entries (Jobs, Premium Business, Ads)
 
 ### Navigation Customization
-- Hide Explore tab
-- Hide Notifications tab
-- Hide Messages tab
-- Hide Communities tab
-- Hide Bookmarks tab
-
-### Layout Options
-- Hide right sidebar
-- Customize post area width
-- Adjust sidebar spacing
+- Hide Explore, Notifications, Messages, Calls, Communities, History, Articles, Creators Studio
+- Hide the floating chat button
 - Hide muted account notices
 
-### Link Management
-- Automatically convert copied x.com links to twitter.com links
+### Layout Options
+- Hide the right sidebar with a larger, window-centered post area (default width 800px, adjustable 400–1200px)
+- The post column stays centered, the left navigation keeps its sticky scrolling, and the layout adapts to the window width
+- The centered layout is skipped on chat pages and narrow windows
+- Adjust right sidebar spacing
+
+### Settings
+- Changes apply instantly to open X tabs, no page reload needed
+- Settings UI available in English, 繁體中文, 简体中文, and 日本語
 
 ## 🛡️ Permissions Explained
 
-- **Storage**: Saves your UI preferences locally
-- **Clipboard Write**: Modifies copied links (optional feature)
-- **Tabs**: Reloads Twitter/X pages when settings change
+- **Storage**: Saves your UI preferences in Chrome sync storage
 - **Host Permissions**: Only for twitter.com and x.com domains
 
 ## 📋 Installation
@@ -50,12 +46,13 @@ A privacy-focused Chrome extension that cleans up the Twitter/X interface by hid
 4. Click "Load unpacked" and select the extension folder
 5. The extension will be available in your Chrome toolbar
 
+Requires Chrome 105 or later (the hide rules use the CSS `:has()` selector).
+
 ## 🔧 Usage
 
 1. Click the extension icon in your toolbar
-2. Configure your preferences in the popup
-3. Settings are automatically saved and applied
-4. Visit Twitter/X to see the changes
+2. Toggle what you want to hide; changes save and apply automatically
+3. Visit Twitter/X to see the changes
 
 ## 🚫 What This Extension Does NOT Do
 
@@ -90,6 +87,8 @@ This extension is built with:
 - Vanilla JavaScript
 - Chrome Extension APIs
 - CSS for UI modifications
+
+Settings defaults and the page CSS live in `shared/settings.js`, shared by the content script, popup, and options page so they cannot drift apart.
 
 ## 📝 License
 

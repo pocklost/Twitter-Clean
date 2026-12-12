@@ -1,28 +1,86 @@
 {
-  "extName": {"message": "X/Twitter Clean menu and sidebar"},
-  "extDescription": {"message": "Hidden Menu, Grok, Premium, Verified, Explore, Notices, Messages, Communities, Bookmarks, Sidebar, Mute, Settings"},
-  "actionTitle": {"message": "X Clean"},
-  "settings": {"message": "Settings"},
-  "save": {"message": "Save"},
-  "hideGrok": {"message": "Hide Grok"},
-  "hidePremiumSignUp": {"message": "Hide Premium Sign-up"},
-  "hideSelectors": {"message": "Hide Subscribe Message"},
-  "hideVerifiedOrgs": {"message": "Hide Verified Orgs"},
-  "hideExplore": {"message": "Hide Explore"},
-  "hideNotifications": {"message": "Hide Notifications"},
-  "hideMessages": {"message": "Hide Messages"},
-  "hideCommunities": {"message": "Hide Communities"},
-  "hideBookmarks": {"message": "Hide Bookmarks"},
-  "hideother": {"message": "Hide other"},
-  "hideMutedNotices": {"message": "Hide Muted Account Notices"},
-  "hideRightColumn": {"message": "Hide Right Column"},
-  "hideChatButton": {"message": "Hide Floating Chat"},
-  "hideCreatorsStudio": {"message": "Hide Creators Studio"},
-  "useLargerCSS": {"message": "Larger Post Area"},
-  "cssWidth": {"message": "Custom width"},
-  "useCustomPadding": {"message": "Right Sidebar Spacing"},
-  "paddingWidth": {"message": "Padding Width"}
-  ,"replaceCopiedLink": {"message": "Change copied x.com to twitter.com"}
+  "extName": {
+    "message": "X/Twitter Cleanup | Hide Menu and Sidebar · Customizable Settings"
+  },
+  "extDescription": {
+    "message": "Hide whatever you want: Grok, Premium, extra menu items and the right sidebar can all be turned off, so you can focus on the posts!"
+  },
+  "actionTitle": {
+    "message": "X Clean"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "hideGrok": {
+    "message": "Hide Grok icon actions"
+  },
+  "hidePremiumSignUp": {
+    "message": "Hide Premium Sign-up"
+  },
+  "hideSelectors": {
+    "message": "Hide Premium subscription card"
+  },
+  "hideVerifiedOrgs": {
+    "message": "Hide Verified Orgs"
+  },
+  "hideExplore": {
+    "message": "Hide Explore"
+  },
+  "hideNotifications": {
+    "message": "Hide Notifications"
+  },
+  "hideMessages": {
+    "message": "Hide Messages"
+  },
+  "hideCalls": {
+    "message": "Hide Calls"
+  },
+  "hideHistory": {
+    "message": "Hide History"
+  },
+  "hideArticles": {
+    "message": "Hide Articles"
+  },
+  "hideCommunities": {
+    "message": "Hide Communities"
+  },
+  "hideother": {
+    "message": "Hide other"
+  },
+  "hideMutedNotices": {
+    "message": "Hide Muted Account Notices"
+  },
+  "hideRightColumn": {
+    "message": "Hide Right Column"
+  },
+  "hideChatButton": {
+    "message": "Hide Floating Chat"
+  },
+  "hideCreatorsStudio": {
+    "message": "Hide Creators Studio"
+  },
+  "useLargerCSS": {
+    "message": "Larger Post Area"
+  },
+  "cssWidth": {
+    "message": "Custom width"
+  },
+  "useCustomPadding": {
+    "message": "Right Sidebar Spacing"
+  },
+  "paddingWidth": {
+    "message": "Padding Width"
+  },
+  "supportDeveloper": {
+    "message": "❤ Support Developer"
+  },
+  "buyMeCoffee": {
+    "message": "Buy me a coffee"
+  },
+  "autoSaved": {
+    "message": "Saved automatically"
+  },
+  "resetDefaults": {
+    "message": "Reset to defaults"
+  }
 }
-
-

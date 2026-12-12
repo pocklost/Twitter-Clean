@@ -1,15 +1,15 @@
 # X Clean Privacy Policy
 
-**Last Updated: September 2025**
+**Last Updated: December 2026**
 
 ## Overview
 
-「X/Twitter Clean menu and sidebar」 is a Chrome extension designed to clean up the X/Twitter interface. We take your privacy seriously, and this policy explains how we handle your data.
+「X/Twitter Cleanup | Hide Menu and Sidebar · Customizable Settings」 is a Chrome extension designed to clean up the X/Twitter interface. We take your privacy seriously, and this policy explains how we handle your data.
 
 ## Data Collection
 
 ### Data We Collect
-「X/Twitter Clean menu and sidebar」 **does not collect, store, or transmit any personal data**. The extension operates entirely on your local device.
+「X/Twitter Cleanup | Hide Menu and Sidebar · Customizable Settings」 **does not collect, store, or transmit any personal data**. The extension operates entirely on your local device.
 
 ### Locally Stored Data
 The extension stores the following settings data in your browser:
@@ -24,14 +24,8 @@ This data is stored only on your local device and is not transmitted to any exte
 ### Storage Permission
 Used to store your personalized settings, ensuring preferences persist after browser restarts.
 
-### Clipboard Write Permission
-Used to implement link replacement functionality, automatically converting copied x.com links to twitter.com links.
-
-### Tabs Permission
-Used to reload X/Twitter tabs after setting changes to ensure new settings take effect immediately.
-
 ### Website Access Permission
-Used exclusively to perform cleanup functions on X/Twitter websites, and does not access any other websites.
+Used exclusively to perform cleanup functions on X/Twitter websites, and does not access any other websites. Setting changes apply instantly through Chrome's storage change events, so no tab access is needed.
 
 ## Data Sharing
 
@@ -43,7 +37,7 @@ Since all data is stored on your local device, data security is entirely protect
 
 ## Third-Party Services
 
-「X/Twitter Clean menu and sidebar」 does not use any third-party analytics services, advertising services, or other external services.
+「X/Twitter Cleanup | Hide Menu and Sidebar · Customizable Settings」 does not use any third-party analytics services, advertising services, or other external services.
 
 ## Policy Changes
 

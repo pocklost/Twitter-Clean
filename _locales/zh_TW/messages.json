@@ -1,28 +1,86 @@
 {
-  "extName": {"message": "X/Twitter 乾淨的選單和側邊欄"},
-  "extDescription": {"message": "乾淨的 選單、Grok、高級訂閱、已認證組織、其他、探索、通知、訊息、社群、書籤、右側邊欄、靜音通知和可自訂設定"},
-  "actionTitle": {"message": "X Clean"},
-  "settings": {"message": "設定"},
-  "save": {"message": "保存"},
-  "hideGrok": {"message": "隱藏 Grok"},
-  "hidePremiumSignUp": {"message": "隱藏 高級訂閱"},
-  "hideSelectors": {"message": "隱藏 訂閱訊息"},
-  "hideVerifiedOrgs": {"message": "隱藏 已認證組織"},
-  "hideExplore": {"message": "隱藏 探索"},
-  "hideNotifications": {"message": "隱藏 通知"},
-  "hideMessages": {"message": "隱藏 訊息"},
-  "hideCommunities": {"message": "隱藏 社群"},
-  "hideBookmarks": {"message": "隱藏 書籤"},
-  "hideother": {"message": "隱藏 其他"},
-  "hideMutedNotices": {"message": "隱藏 靜音帳戶通知"},
-  "hideRightColumn": {"message": "隱藏 右側邊欄"},
-  "hideChatButton": {"message": "隱藏懸浮聊天"},
-  "hideCreatorsStudio": {"message": "隱藏 創作者工作室"},
-  "useLargerCSS": {"message": "更大貼文區域"},
-  "cssWidth": {"message": "自訂寬度"},
-  "useCustomPadding": {"message": "右側邊欄間距"},
-  "paddingWidth": {"message": "間距寬度"}
-  ,"replaceCopiedLink": {"message": "將複製的 x.com 改為 twitter.com"}
+  "extName": {
+    "message": "X/Twitter 乾淨化｜隱藏選單與側邊欄・自定義設定"
+  },
+  "extDescription": {
+    "message": "想藏就藏：Grok、Premium、多餘選單與右側邊欄都能關掉，貼文看得更專注！"
+  },
+  "actionTitle": {
+    "message": "X Clean"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "hideGrok": {
+    "message": "隱藏 Grok 圖示操作"
+  },
+  "hidePremiumSignUp": {
+    "message": "隱藏 高級訂閱"
+  },
+  "hideSelectors": {
+    "message": "隱藏 Premium 訂閱卡片"
+  },
+  "hideVerifiedOrgs": {
+    "message": "隱藏 已認證組織"
+  },
+  "hideExplore": {
+    "message": "隱藏 探索"
+  },
+  "hideNotifications": {
+    "message": "隱藏 通知"
+  },
+  "hideMessages": {
+    "message": "隱藏 訊息"
+  },
+  "hideCalls": {
+    "message": "隱藏 通話"
+  },
+  "hideHistory": {
+    "message": "隱藏 歷史記錄"
+  },
+  "hideArticles": {
+    "message": "隱藏 文章"
+  },
+  "hideCommunities": {
+    "message": "隱藏 社群"
+  },
+  "hideother": {
+    "message": "隱藏 其他"
+  },
+  "hideMutedNotices": {
+    "message": "隱藏 靜音帳戶通知"
+  },
+  "hideRightColumn": {
+    "message": "隱藏 右側邊欄"
+  },
+  "hideChatButton": {
+    "message": "隱藏懸浮聊天"
+  },
+  "hideCreatorsStudio": {
+    "message": "隱藏 創作者工作室"
+  },
+  "useLargerCSS": {
+    "message": "更大貼文區域"
+  },
+  "cssWidth": {
+    "message": "自訂寬度"
+  },
+  "useCustomPadding": {
+    "message": "右側邊欄間距"
+  },
+  "paddingWidth": {
+    "message": "間距寬度"
+  },
+  "supportDeveloper": {
+    "message": "❤ 支持開發者"
+  },
+  "buyMeCoffee": {
+    "message": "點我請杯咖啡"
+  },
+  "autoSaved": {
+    "message": "已自動保存"
+  },
+  "resetDefaults": {
+    "message": "重設為預設"
+  }
 }
-
-

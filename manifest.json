@@ -1,52 +1,54 @@
 {
-  "manifest_version": 3,
-  "name": "__MSG_extName__",
-  "description": "__MSG_extDescription__",
-  "version": "1.1",
-  "author": "Pocktuc",
-  "default_locale": "en",
-  "icons": {
-    "128": "icons/icon128.png"
-  },
   "action": {
-    "default_title": "__MSG_actionTitle__",
-    "default_popup": "popup/popup.html"
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup/popup.html",
+    "default_title": "__MSG_actionTitle__"
   },
-  "options_page": "options/options.html",
-  "permissions": [
-    "storage",
-    "clipboardWrite",
-    "tabs"
-  ],
-  "host_permissions": [
-    "https://x.com/*",
-    "https://twitter.com/*",
-    "http://x.com/*",
-    "http://twitter.com/*"
-  ],
+  "author": "Pocktuc",
   "content_scripts": [
     {
+      "all_frames": false,
+      "js": [
+        "shared/settings.js",
+        "content/content.js"
+      ],
       "matches": [
         "https://x.com/*",
-        "https://twitter.com/*",
-        "http://x.com/*",
-        "http://twitter.com/*"
+        "https://twitter.com/*"
       ],
-      "js": ["content/content.js"],
-      "run_at": "document_start",
-      "all_frames": false
+      "run_at": "document_start"
     }
   ],
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self';"
   },
-  "web_accessible_resources": [],
-  "minimum_chrome_version": "88",
+  "default_locale": "en",
+  "description": "__MSG_extDescription__",
   "homepage_url": "https://github.com/movweiwei/Twitter-Clean",
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "minimum_chrome_version": "105",
+  "name": "__MSG_extName__",
   "options_ui": {
-    "page": "options/options.html",
-    "open_in_tab": false
-  }
+    "open_in_tab": true,
+    "page": "options/options.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "version": "1.2"
 }
-
-
